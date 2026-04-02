@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-31T22:46:35.954231" rpa="false" schemaversion="5">
+<suite id="s1" name="DemoProject" source="C:\DemoProject">
+<suite id="s1-s1" name="Demo2 Robot Suite" source="C:\DemoProject\demo2_robot_suite">
+<suite id="s1-s1-s1" name="De" source="C:\DemoProject\demo2_robot_suite\de">
+<suite id="s1-s1-s1-s1" name="Demo1 Suite Copy" source="C:\DemoProject\demo2_robot_suite\de\demo1_suite copy.robot">
+<test id="s1-s1-s1-s1-t1" name="TC1" line="7">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${browser_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-31T22:46:36.177930" elapsed="0.000831"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>message=hello world</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-31T22:46:36.179145" elapsed="0.000600"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Welcome to robot framework session</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-31T22:46:36.180093" elapsed="0.000548"/>
+</kw>
+<status status="PASS" start="2026-03-31T22:46:36.172625" elapsed="0.008356"/>
+</test>
+<status status="PASS" start="2026-03-31T22:46:36.102493" elapsed="0.082407"/>
+</suite>
+<status status="PASS" start="2026-03-31T22:46:36.006387" elapsed="0.182166"/>
+</suite>
+<status status="PASS" start="2026-03-31T22:46:36.002062" elapsed="0.217948"/>
+</suite>
+<status status="PASS" start="2026-03-31T22:46:35.961030" elapsed="0.263861"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="DemoProject" id="s1" pass="1" fail="0" skip="0">DemoProject</stat>
+<stat name="Demo2 Robot Suite" id="s1-s1" pass="1" fail="0" skip="0">DemoProject.Demo2 Robot Suite</stat>
+<stat name="De" id="s1-s1-s1" pass="1" fail="0" skip="0">DemoProject.Demo2 Robot Suite.De</stat>
+<stat name="Demo1 Suite Copy" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">DemoProject.Demo2 Robot Suite.De.Demo1 Suite Copy</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

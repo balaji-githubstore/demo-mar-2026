@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.12 on win32)" generated="2026-04-02T17:18:07.080137" rpa="false" schemaversion="5">
+<suite id="s1" name="Demo1" source="C:\DemoProject\demo3_robot_suite\demo1.robot">
+<test id="s1-t1" name="TC1" line="6">
+<kw name="Load JSON from file" owner="RPA.JSON">
+<msg time="2026-04-02T17:18:07.164423" level="INFO">Loading JSON from file: C:\DemoProject\config\data.json</msg>
+<msg time="2026-04-02T17:18:07.164778" level="INFO">${json} = {'id': 0, 'category': {'id': 0, 'name': 'string'}, 'name': 'doggie', 'photoUrls': ['string'], 'tags': [{'id': 10, 'name': 'string'}, {'id': 20, 'name': 'string'}], 'status': 'available'}</msg>
+<var>${json}</var>
+<arg>${EXECDIR}${/}config${/}data.json</arg>
+<doc>Load JSON data from a file, and return it as JSON serializable object.
+Depending on the input file the object can be either a dictionary,
+a list, or a scalar value.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.164049" elapsed="0.000770"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${json}[id]</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.165102" elapsed="0.000432"/>
+</kw>
+<kw name="Get values from JSON" owner="RPA.JSON">
+<msg time="2026-04-02T17:18:07.166219" level="INFO">Get values from JSON with expression: '$'</msg>
+<msg time="2026-04-02T17:18:07.189569" level="INFO">${output} = [{'id': 0, 'category': {'id': 0, 'name': 'string'}, 'name': 'doggie', 'photoUrls': ['string'], 'tags': [{'id': 10, 'name': 'string'}, {'id': 20, 'name': 'string'}], 'status': 'available'}]</msg>
+<var>${output}</var>
+<arg>${json}</arg>
+<arg>$</arg>
+<doc>Get all values from a JSON serializable object that match the given expression.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.165759" elapsed="0.023935"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${output}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.190429" elapsed="0.001204"/>
+</kw>
+<kw name="Get values from JSON" owner="RPA.JSON">
+<msg time="2026-04-02T17:18:07.193241" level="INFO">Get values from JSON with expression: '$.id'</msg>
+<msg time="2026-04-02T17:18:07.211782" level="INFO">${output} = [0]</msg>
+<var>${output}</var>
+<arg>${json}</arg>
+<arg>$.id</arg>
+<doc>Get all values from a JSON serializable object that match the given expression.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.192242" elapsed="0.019577"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${output}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.212140" elapsed="0.000445"/>
+</kw>
+<kw name="Get values from JSON" owner="RPA.JSON">
+<msg time="2026-04-02T17:18:07.213117" level="INFO">Get values from JSON with expression: '$.photoUrls'</msg>
+<msg time="2026-04-02T17:18:07.230589" level="INFO">${output} = [['string']]</msg>
+<var>${output}</var>
+<arg>${json}</arg>
+<arg>$.photoUrls</arg>
+<doc>Get all values from a JSON serializable object that match the given expression.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.212809" elapsed="0.017819"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${output}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.230922" elapsed="0.000396"/>
+</kw>
+<kw name="Get values from JSON" owner="RPA.JSON">
+<msg time="2026-04-02T17:18:07.231829" level="INFO">Get values from JSON with expression: '$..id'</msg>
+<msg time="2026-04-02T17:18:07.249744" level="INFO">${output} = [0, 0, 10, 20]</msg>
+<var>${output}</var>
+<arg>${json}</arg>
+<arg>$..id</arg>
+<doc>Get all values from a JSON serializable object that match the given expression.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.231526" elapsed="0.018262"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${output}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.250301" elapsed="0.000407"/>
+</kw>
+<kw name="Get values from JSON" owner="RPA.JSON">
+<msg time="2026-04-02T17:18:07.251226" level="INFO">Get values from JSON with expression: '$.tags[?(@.id&gt;11)]'</msg>
+<msg time="2026-04-02T17:18:07.270034" level="INFO">${output} = [{'id': 20, 'name': 'string'}]</msg>
+<var>${output}</var>
+<arg>${json}</arg>
+<arg>$.tags[?(@.id&gt;11)]</arg>
+<doc>Get all values from a JSON serializable object that match the given expression.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.250925" elapsed="0.019148"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${output}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-02T17:18:07.270389" elapsed="0.000424"/>
+</kw>
+<status status="PASS" start="2026-04-02T17:18:07.163268" elapsed="0.107771"/>
+</test>
+<status status="PASS" start="2026-04-02T17:18:07.081945" elapsed="0.189813"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Demo1" id="s1" pass="1" fail="0" skip="0">Demo1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
